@@ -33,6 +33,26 @@ outputs:
     - JSON
 
 params:
+  homeInfoParams:
+    Title: "Greeting, fellow earthlings! 🙃"
+    Content: |
+      I like to spend my time researching and learning about how to use technology—privately.
+
+      - This is a place where you can get my latest thoughts on privacy, technology, and user freedom.
+      - Occasionally you can find me detouring into homelab and programming adventures as well!
+
+
+  socialIcons:
+    - name: email
+      title: "Send me mail"
+      url: "mailto:gongfu2957@proton.me"
+    - name: youtube
+      title: "Youtube Channel"
+      url: "https://youtube.com/@ptp-media"
+    - name: github
+      title: "My code on GitHub"
+      url: "https://github.com/YOURUSERNAME"
+
   fuseOpts:
     isCaseSensitive: false
     includeScore: true
