@@ -34,7 +34,7 @@ outputs:
 
 params:
   homeInfoParams:
-    Title: "Greeting, fellow earthlings! 🙃"
+    Title: "Greetings, fellow traveler! 👋"
     Content: |
       I like to spend my time researching and learning about how to use technology—privately.
 
