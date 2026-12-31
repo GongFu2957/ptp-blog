@@ -1,0 +1,9 @@
+baseURL: "https://example.com/"     # placeholder — CI overrides this
+locale: en-us
+title: Private Technology Project 
+theme: ["PaperMod"]
+
+caches:
+  images:
+    dir: :cacheDir/images
+
