@@ -13,18 +13,14 @@ menu:
       name: About
       pageRef: /about
       weight: 20
-    - identifier: contact
-      name: Contact
-      pageRef: /contact
-      weight: 30
     - identifier: search
       name: Search
       pageRef: /search
-      weight: 40
+      weight: 30
     - identifier: tags
       name: Tags
       pageRef: /tags
-      weight: 50
+      weight: 40
 
 caches:
   images:
