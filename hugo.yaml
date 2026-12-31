@@ -51,7 +51,7 @@ params:
       url: "https://youtube.com/@ptp-media"
     - name: github
       title: "My code on GitHub"
-      url: "https://github.com/YOURUSERNAME"
+      url: "https://github.com/GongFu2957"
 
   fuseOpts:
     isCaseSensitive: false
