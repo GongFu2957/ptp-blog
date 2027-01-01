@@ -33,6 +33,7 @@ outputs:
     - JSON
 
 params:
+  showShareButtons: true
   homeInfoParams:
     Title: "Greetings, fellow traveler! 👋"
     Content: |
